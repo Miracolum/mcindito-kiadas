@@ -1,8 +1,8 @@
-# MCIndito kiadások
+# MCIndito releases
 
-Ez a repó az MCIndito launcher hivatalos kiadásait tartalmazza.
-A launcher a legfrissebb kiadás `kiadas.json` fájlja alapján frissül.
+This repository contains the official releases of the MCIndito launcher.
+The launcher updates itself from the `kiadas.json` file of the latest release.
 
-Telepítés: töltsd le a legfrissebb `MCIndito-<verzió>.zip` fájlt, csomagold ki, és indítsd el az `MCIndito.exe`-t.
+Installation: download the latest `MCIndito-<version>.zip`, extract it, and run `MCIndito.exe` (Windows 10/11, 64-bit).
 
-Ellenőrzés: `sha256sum -c MCIndito.exe.sha256`
+Verification: `sha256sum -c MCIndito.exe.sha256`
